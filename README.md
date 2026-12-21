@@ -22,6 +22,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, Streamlit, Git
 
 ## Repository structure
 
+```text
 An-Algorithm-A-Day-Keeps-Boredom-Away/
 ├── Day_01_Linear_Regression/
 │   ├── dataset/
@@ -34,6 +35,7 @@ An-Algorithm-A-Day-Keeps-Boredom-Away/
 │   └── README.md
 ├── Day_02_.../
 └── README.md
+```
 
 ## Run any project locally
 ```bash
