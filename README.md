@@ -29,58 +29,58 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 
 ### Regression
 
-| Day | Algorithm | Status |
-|---|---|---|
-| 1 | Simple Linear Regression | [House Price Prediction](01-Linear-Regression/) |
-| 2 | Multiple Linear Regression | Planned |
-| 3 | Polynomial Regression | Planned |
-| 4 | Ridge Regression | Planned |
-| 5 | Lasso Regression | Planned |
-| 6 | Elastic Net | Planned |
+| Day | Algorithm |
+|---|---|
+| 1 | Simple Linear Regression |
+| 2 | Multiple Linear Regression |
+| 3 | Polynomial Regression |
+| 4 | Ridge Regression |
+| 5 | Lasso Regression |
+| 6 | Elastic Net |
 
 ### Classification
 
-| Day | Algorithm | Status |
-|---|---|---|
-| 7 | Logistic Regression | Planned |
-| 8 | K-Nearest Neighbors | Planned |
-| 9 | Naive Bayes | Planned |
-| 10 | Support Vector Machine | Planned |
-| 11 | Decision Tree | Planned |
+| Day | Algorithm |
+|---|---|
+| 7 | Logistic Regression |
+| 8 | K-Nearest Neighbors |
+| 9 | Naive Bayes |
+| 10 | Support Vector Machine |
+| 11 | Decision Tree |
 
 ### Ensemble and advanced supervised
 
-| Day | Algorithm | Status |
-|---|---|---|
-| 12 | Support Vector Regression | Planned |
-| 13 | Random Forest | Planned |
-| 14 | Extra Trees | Planned |
-| 15 | AdaBoost | Planned |
-| 16 | Gradient Boosting | Planned |
-| 17 | XGBoost | Planned |
-| 18 | LightGBM | Planned |
-| 19 | CatBoost | Planned |
-| 20 | Stacking | Planned |
+| Day | Algorithm |
+|---|---|
+| 12 | Support Vector Regression |
+| 13 | Random Forest |
+| 14 | Extra Trees |
+| 15 | AdaBoost |
+| 16 | Gradient Boosting |
+| 17 | XGBoost |
+| 18 | LightGBM |
+| 19 | CatBoost |
+| 20 | Stacking |
 
 ### Clustering
 
-| Day | Algorithm | Status |
-|---|---|---|
-| 21 | K-Means | Planned |
-| 22 | Hierarchical Clustering | Planned |
-| 23 | DBSCAN | Planned |
-| 24 | Gaussian Mixture Model | Planned |
-| 25 | Mean Shift | Planned |
+| Day | Algorithm |
+|---|---|
+| 21 | K-Means |
+| 22 | Hierarchical Clustering |
+| 23 | DBSCAN |
+| 24 | Gaussian Mixture Model |
+| 25 | Mean Shift |
 
 ### Dimensionality reduction, patterns and more
 
-| Day | Algorithm | Status |
-|---|---|---|
-| 26 | Principal Component Analysis | Planned |
-| 27 | Linear Discriminant Analysis | Planned |
-| 28 | Apriori | Planned |
-| 29 | Isolation Forest | Planned |
-| 30 | Multi-layer Perceptron | Planned |
+| Day | Algorithm |
+|---|---|
+| 26 | Principal Component Analysis |
+| 27 | Linear Discriminant Analysis |
+| 28 | Apriori |
+| 29 | Isolation Forest |
+| 30 | Multi-layer Perceptron |
 
 ## Tech stack
 
