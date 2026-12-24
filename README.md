@@ -102,6 +102,13 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 | Classification | Accuracy, precision, recall, F1-score |
 | Clustering | Silhouette score, visual inspection |
 
+## Deploy on Render
+
+- **Root Directory:** `Directory Name`
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `gunicorn app:app`
+- **Environment variable:** `PYTHON_VERSION=3.12.11`
+
 ## Note
 
 These are learning projects. Their predictions should not be used for real financial, medical or other important decisions.
