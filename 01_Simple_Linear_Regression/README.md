@@ -27,7 +27,7 @@ Each extra square foot adds about 200.56 to the predicted price.
 
 - **Dataset:** https://www.kaggle.com/datasets/prokshitha/home-value-insights
 - **R² score:** 0.9832220818502722
-- **MAE:** _add from your notebook_
+- **MAE:** 27179.529737263714
 - **RMSE:** 32885.94185570303
 
 ## Project files
