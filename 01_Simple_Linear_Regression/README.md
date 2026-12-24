@@ -1,53 +1,48 @@
-# An Algorithm a Day Keeps Boredom Away!
+# Day 1: House Price Prediction (Simple Linear Regression)
 
-A 30-day Machine Learning learning-in-public series. Every day I learn one algorithm, understand how it works, build a small project with it, turn that project into a working web app, and deploy it online so anyone can try it.
+A Flask web app that estimates a house price from its square footage, using a model I trained with scikit-learn.
 
-## Goal
-- Understand 30 Machine Learning algorithms, not just their definitions
-- Build 30 beginner-friendly projects
-- Turn each one into a functional app
-- Deploy every app with a live link
-- Share the journey, results and lessons on LinkedIn
+**Live demo:** https://an-algorithm-a-day-keeps-the-boredom-away-vcem.onrender.com
 
-## What each day includes
-1. An interesting question about the algorithm
-2. The theory in plain language
-3. A hands-on project: exploration, preprocessing, training and evaluation
-4. A Streamlit app with input validation and error handling
-5. A live deployed demo
-6. Real evaluation results, never made-up numbers
+## How the algorithm works
 
-## Tech stack
-Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, Streamlit, Git and GitHub
+Simple Linear Regression fits a straight line that best describes the relationship between one input and one output. It picks the line with the smallest sum of squared differences between actual and predicted values.
 
-## Repository structure
+The line learned by this model:
 
-```text
-An-Algorithm-A-Day-Keeps-Boredom-Away/
-├── Day_01_Linear_Regression/
-│   ├── dataset/
-│   ├── model/
-│   ├── notebooks/
-│   ├── screenshots/
-│   ├── app.py
-│   ├── train_model.py
-│   ├── requirements.txt
-│   └── README.md
-├── Day_02_.../
-└── README.md
-```
+`House_Price = 200.5569 × Square_Footage + 54228.5628`
 
-## Run any project locally
-```bash
-cd Day_01_Linear_Regression
-pip install -r requirements.txt
-python -m streamlit run app.py
-```
+Each extra square foot adds about 200.56 to the predicted price.
 
-## Notes
-- I'm a student, and these projects are learning exercises, not production systems.
-- Datasets are small and public, so results are for learning and shouldn't be used for real decisions.
-- Feedback and corrections are very welcome. Please open an issue.
+## Model details
 
-## Connect
-LinkedIn: https://www.linkedin.com/in/aarya-ashtekar/
+| Item | Value |
+|---|---|
+| Input | `Square_Footage` |
+| Output | `House_Price` |
+| Algorithm | `LinearRegression` |
+| scikit-learn | 1.6.1 |
+
+## Dataset and evaluation
+
+- **Dataset:** https://www.kaggle.com/datasets/prokshitha/home-value-insights
+- **R² score:** 0.9832220818502722
+- **MAE:** _add from your notebook_
+- **RMSE:** 32885.94185570303
+
+## Project files
+
+- `app.py`: the Flask application
+- `requirements.txt`: the dependencies
+- `Linear_Regression.pkl`: the trained model
+
+## Deploy on Render
+
+- **Root Directory:** `01-Simple-Linear-Regression`
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `gunicorn app:app`
+- **Environment variable:** `PYTHON_VERSION=3.12.11`
+
+## Limitations
+
+The model uses size only. It ignores location, age, condition and other factors, so treat the result as a learning example, not a real valuation.
