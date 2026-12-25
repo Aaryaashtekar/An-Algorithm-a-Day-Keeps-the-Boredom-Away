@@ -2,7 +2,7 @@
 
 An interactive Flask app that compares a degree-5 polynomial curve with a straight line for predicting house price from square footage.
 
-**Live demo:** _add your Render link_
+**Live demo:** https://an-algorithm-a-day-keeps-the-boredom.onrender.com/
 
 ## The concept
 
