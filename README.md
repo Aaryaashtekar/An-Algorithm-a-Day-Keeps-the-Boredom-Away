@@ -32,7 +32,7 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 | 1 | Simple Linear Regression | [Completed](https://an-algorithm-a-day-keeps-the-boredom-away-vcem.onrender.com) |
 | 2 | Multiple Linear Regression | [Completed](https://an-algorithm-a-day-keeps-the-boredom-away-gl83.onrender.com/#message) |
 | 3 | Polynomial Regression | [Completed](https://an-algorithm-a-day-keeps-the-boredom.onrender.com/) |
-| 4 | Ridge Regression | [Completed] (https://an-algorithm-a-day-keeps-the-boredom-4v3o.onrender.com/) |
+| 4 | Ridge Regression | [Completed](https://an-algorithm-a-day-keeps-the-boredom-4v3o.onrender.com/) |
 | 5 | Lasso Regression | Planned |
 | 6 | Elastic Net | Planned |
 
