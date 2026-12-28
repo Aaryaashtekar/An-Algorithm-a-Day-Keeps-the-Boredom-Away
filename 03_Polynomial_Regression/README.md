@@ -1,10 +1,10 @@
-# Day 3: House Price Prediction (Polynomial Regression)
+# Day 3: Polynomial Regression
 
 An interactive Flask app that compares a degree-5 polynomial curve with a straight line for predicting house price from square footage.
 
 **Live demo:** https://an-algorithm-a-day-keeps-the-boredom.onrender.com/
 
-## The concept
+## How the algorithm works? 
 
 Polynomial Regression is a supervised learning method for predicting continuous values when the relationship may be curved. It adds powers of the input as new features:
 
@@ -16,15 +16,17 @@ It is still linear regression underneath, because the equation is linear in its 
 |---|---|
 | Too low | May underfit and miss the pattern |
 | Suitable | Captures the general pattern |
-| Too high | May overfit and behave wildly outside the data |
+| Too high | May overfit and behave wildly outside the data |d
 
-## Results (test data)
+## Dataset and Evaluation
 
-| Metric | Straight line (Day 1) | Degree 5 (Day 3) |
-|---|---|---|
-| R² | 0.983 | 0.979 |
-| RMSE | 32,886 | 36,823 |
-| MAE | 27180 | 30,168 |
+- **Dataset:** https://www.kaggle.com/datasets/prokshitha/home-value-insights
+
+| Metric | Simple Linear Regression (Day 1) | Multiple Linear Regression (Day 2) | Polynomial Linear Regression (Day 3) |
+|---|---|---|---|
+| R² | 0.983 |0.998 | 0.979 |
+| RMSE | 32,886 | 10,071 |36,823 |
+| MAE | 27180 | 8,175 |30,168 |
 
 ## What I learned
 
@@ -32,8 +34,6 @@ It is still linear regression underneath, because the equation is linear in its 
 - **Extrapolation is risky.** At 8,000 sq ft the curve predicts about 11.8 million, against 1.7 million for the line.
 - **Scaling matters.** Unscaled high powers made the fit numerically unstable (effective rank 3 of 5).
 
-## Project files
-
-- `app.py`: the Flask application
-- `requirements.txt`: the dependencies
-- `Polynomial_Regression.pkl`: the trained model (scikit-learn)
+## Limitations 
+- A higher degree can overfit and doesn't guarantee better results: my degree-5 model scored slightly worse than the straight line.
+- Predictions outside the training range can be wildly unrealistic.

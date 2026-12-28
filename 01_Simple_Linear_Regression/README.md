@@ -1,4 +1,4 @@
-# Day 1: House Price Prediction (Simple Linear Regression)
+# Day 1: Simple Linear Regression
 
 A Flask web app that estimates a house price from its square footage, using a model I trained with scikit-learn.
 
@@ -23,26 +23,21 @@ Each extra square foot adds about 200.56 to the predicted price.
 | Algorithm | `LinearRegression` |
 | scikit-learn | 1.6.1 |
 
-## Dataset and evaluation
+## Dataset and Evaluation
 
 - **Dataset:** https://www.kaggle.com/datasets/prokshitha/home-value-insights
-- **R² score:** 0.9832220818502722
-- **MAE:** 27179.529737263714
-- **RMSE:** 32885.94185570303
 
-## Project files
+| Metric | Simple Regression (Day 1) |
+|---|---|
+| R² | 0.983 |
+| RMSE | 32,886 |
+| MAE | 27180 |
 
-- `app.py`: the Flask application
-- `requirements.txt`: the dependencies
-- `Linear_Regression.pkl`: the trained model
+## What I Learned 
 
-## Deploy on Render
-
-- **Root Directory:** `01-Simple-Linear-Regression`
-- **Build Command:** `pip install -r requirements.txt`
-- **Start Command:** `gunicorn app:app`
-- **Environment variable:** `PYTHON_VERSION=3.12.11`
+- **One feature can explain a lot:** square footage alone gave an R² of about 0.983.
+- **The model is easy to interpret**, as each extra square foot adds about 200.56 to the predicted price.
+- MAE (about 27,180) and RMSE (about 32,886) show the size of prediction errors, which R² alone doesn't.
 
 ## Limitations
-
 The model uses size only. It ignores location, age, condition and other factors, so treat the result as a learning example, not a real valuation.
