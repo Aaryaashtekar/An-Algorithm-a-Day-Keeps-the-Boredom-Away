@@ -16,7 +16,7 @@ It is still linear regression underneath, because the equation is linear in its 
 |---|---|
 | Too low | May underfit and miss the pattern |
 | Suitable | Captures the general pattern |
-| Too high | May overfit and behave wildly outside the data |d
+| Too high | May overfit and behave wildly outside the data |
 
 ## Dataset and Evaluation
 
