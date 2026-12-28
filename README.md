@@ -24,8 +24,6 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 6. **Build** a simple Flask app with input validation.
 7. **Test** it locally.
 8. **Deploy** it on Render.
-9. **Share** the project on LinkedIn.
-    
 
 ### Regression
 
@@ -89,7 +87,7 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 | Language | Python |
 | Data handling | Pandas, NumPy |
 | Machine Learning | Scikit-learn, plus other libraries where an algorithm needs them |
-| Experiments | Jupyter Notebook |
+| Experiments | Google Colab |
 | Web app | Flask |
 | Production server | Gunicorn |
 | Hosting | Render |
@@ -101,6 +99,19 @@ I'm a Computer Engineering graduate learning Machine Learning and Data Science. 
 | Regression | R², MAE, RMSE |
 | Classification | Accuracy, precision, recall, F1-score |
 | Clustering | Silhouette score, visual inspection |
+
+## Project files
+
+- `app.py`: the Flask application
+- `requirements.txt`: the dependencies
+- `XYZ_Model.pkl`: the trained model 
+
+## Deploy on Render
+
+- **Root Directory:** `01-Simple-Linear-Regression`
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `gunicorn app:app`
+- **Environment variable:** `PYTHON_VERSION=3.12.11`
 
 ## Note
 
