@@ -38,7 +38,9 @@ Each value is the price change for a one standard deviation increase, with the o
 - **Dataset:** https://www.kaggle.com/datasets/prokshitha/home-value-insights
 
 | Metric | Simple Linear Regression (Day 1) | Multiple Linear Regression (Day 2) | Polynomial Linear Regression (Day 3) | Ridge Regression (Day 4) | Lasso Rigression (Day 5)
+
 |---|---|---|---|---|---|
+
 | R² | 0.983 | 0.998 | 0.979 | 0.998 | 0.998 |
 | RMSE | 32,886 | 10,071 |36,823 | 10,071 | 10,072 |
 | MAE |27180 | 8,175 |30,168 | 8,175 | 8,176 |
